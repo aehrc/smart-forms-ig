@@ -10,7 +10,7 @@ To establish a trust relationship between the PMS and the SHC App that enables t
 | Attribute    | Value                                          |
 |--------------|--------------------------------------------------|
 | Client Name  | Smart Health Checks Application                  |
-| Redirect URIs | https://healthchecks.smartforms.io/             |
+| Redirect URIs | https://healthchecks.smartforms.io            |
 
 How this client registration is performed is not specified in this implementation guide and it is the responsibility of the PMS administrator to ensure the client details are configured as specified above. 
 
