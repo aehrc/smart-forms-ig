@@ -107,6 +107,8 @@ Review the extension type for ContainedResourceReference: extensions should not 
 # WARNING 08: Modular Questionnaire - URL of assembled questionnaire SHALL be the same as its base questionnnaire
 The URL 'http://www.health.gov.au/assessments/mbs/715' has already been used by AssemblyInstructions%
 The URL 'http://www.health.gov.au/assessments/mbs/715' is also used by AboriginalTorresStraitIslanderHealthCheck%
+The URL 'http://www.health.gov.au/assessments/mbs/715/BirthTo5' has already been used by AssemblyInstructions-BirthTo5%
+The URL 'http://www.health.gov.au/assessments/mbs/715/BirthTo5' is also used by AboriginalTorresStraitIslanderHealthCheck-BirthTo5%
 
 # WARNING 09: INHERITED FROM AU BASE: AU Base does not pin the version of these standard FHIR extensions sourced from the FHIR Extensions Pack.
 There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/patient-birthPlace'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.3.0-ballot-tc1', found versions: 1.0.0 (from hl7.fhir.uv.extensions.r4#1.0.0), 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.1.0-cibuild (from hl7.fhir.uv.extensions.r4#5.1.0-snapshot1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0-ballot-tc1 (from hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/patient-birthPlace' to 'http://hl7.org/fhir/StructureDefinition/patient-birthPlace|5.3.0-ballot-tc1'

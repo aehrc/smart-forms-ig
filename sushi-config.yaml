@@ -115,7 +115,29 @@ parameters:
     - 'http://www.health.gov.au/assessments/mbs/715/Consent'
     - 'http://www.health.gov.au/assessments/mbs/715/FinalisingHealthCheck'
     - 'http://www.health.gov.au/assessments/mbs/715/HealthPrioritiesSummary'
-    - 'http://www.health.gov.au/assessments/mbs/715/PatientDetails'    
+    - 'http://www.health.gov.au/assessments/mbs/715/PatientDetails'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/AboutTheHealthCheck'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/AllergiesAdverseReactions'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/Consent'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/CurrentPriorities'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/EarHealthAndHearing'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/Examination'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/EyeHealth'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/FamilyHistory'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/FinalisingHealthCheck'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/HealthPrioritiesSummary'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/HealthyEating'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/Immunisation'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/LearningAndDevelopment'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/MedicalHistoryCurrentProblems'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/OralAndDentalHealth'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/PatientDetails'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/PhysicalActivityAndScreenTime'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/RedFlagsEarlyIdentificationGuide'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/RegularMedications'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/Skin'
+    - 'http://www.health.gov.au/assessments/mbs/715/BirthTo5/SocialHistoryChild'
     - 'http://hl7.org/fhir/questionnaire-item-control'
     - 'http://hl7.org/fhir/ValueSet/questionnaire-item-control'
     - 'https://healthterminologies.gov.au/fhir/ValueSet/biological-sex-1'
@@ -363,6 +385,10 @@ resources:
   Questionnaire/AboriginalTorresStraitIslanderHealthCheck:
     name: Questionnaire - Aboriginal Torres Strait Islander Health Check
     description: The Aboriginal and Torres Strait Islander Health Check Questionnaire. This Questionnaire is fully assembled and is the form used in the Smart Health Checks App.
+    exampleBoolean: false
+  Questionnaire/AboriginalTorresStraitIslanderHealthCheck-BirthTo5:
+    name: Questionnaire - Aboriginal Torres Strait Islander Health Check (Infants and Preschool)
+    description: The Aboriginal and Torres Strait Islander Health Check (Infants and Preschool) Questionnaire for children aged birth to 5 years. This Questionnaire is fully assembled and contains only the questions relevant to the birth to 5 age group.
     exampleBoolean: false
 
 #
