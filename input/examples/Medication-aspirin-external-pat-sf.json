@@ -1,0 +1,19 @@
+{
+    "resourceType": "Medication",
+    "id": "aspirin-external-pat-sf",
+    "meta": {
+        "profile": [
+            "https://smartforms.csiro.au/ig/StructureDefinition/SHCMedication"
+        ]
+    },
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "23173011000036104",
+                "display": "Aspirin 100 mg tablet"
+            }
+        ],
+        "text": "Aspirin 100mg tab"
+    }
+}

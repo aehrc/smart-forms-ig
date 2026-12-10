@@ -9,6 +9,7 @@ Alias: $au-core-condition = http://hl7.org.au/fhir/core/StructureDefinition/au-c
 Alias: $au-core-encounter = http://hl7.org.au/fhir/core/StructureDefinition/au-core-encounter
 Alias: $au-core-immunization = http://hl7.org.au/fhir/core/StructureDefinition/au-core-immunization
 Alias: $au-core-medication = http://hl7.org.au/fhir/core/StructureDefinition/au-core-medication
+Alias: $au-core-medicationrequest = http://hl7.org.au/fhir/core/StructureDefinition/au-core-medicationrequest
 Alias: $au-core-medicationstatement = http://hl7.org.au/fhir/core/StructureDefinition/au-core-medicationstatement
 Alias: $au-core-bloodpressure = http://hl7.org.au/fhir/core/StructureDefinition/au-core-bloodpressure
 Alias: $au-core-bodyheight = http://hl7.org.au/fhir/core/StructureDefinition/au-core-bodyheight
@@ -269,6 +270,30 @@ Description: "This profile sets the minimum expectations for a Medication resour
 * code MS
 * code insert obligationServer (2, SHALL:populate-if-known)
 * code insert obligationApp (3, SHALL:process)
+
+Profile: SmartHealthChecksMedicationRequest
+Parent: $au-core-medicationrequest
+Id: SHCMedicationRequest
+Title: "Smart Health Checks MedicationRequest"
+Description: "This profile sets the minimum expectations for a MedicationRequest resource to search and record medication request information when used within Smart Health Checks."
+
+* status MS
+* status insert obligationServer (2, SHALL:populate)
+* intent MS
+* intent insert obligationServer (2, SHALL:populate)
+* intent insert obligationApp (3, SHALL:process)
+* medicationCodeableConcept MS
+* medicationCodeableConcept insert obligationServer (2, SHALL:populate-if-known)
+* medicationCodeableConcept insert obligationApp (3, SHALL:process)
+* medicationReference MS
+* medicationReference only Reference(SHCMedication)
+* medicationReference insert obligationServer (2, SHALL:populate-if-known)
+* medicationReference insert obligationApp (3, SHALL:process)
+* subject MS
+* subject insert obligationServer (2, SHALL:populate)
+* authoredOn MS
+* authoredOn insert obligationServer (2, SHALL:populate)
+* authoredOn insert obligationApp (3, SHALL:process)
 
 Profile: SmartHealthChecksPathologyResult
 Parent: $au-core-diagnosticresult-path

@@ -28,6 +28,7 @@ The SHC App requests the following scopes, these should be configured in the SHC
 - patient/Encounter.r
 - patient/Immunization.cs
 - patient/Medication.r
+- patient/MedicationRequest.s
 - patient/MedicationStatement.cus
 - patient/Observation.cs
 - patient/Patient.r
@@ -134,7 +135,7 @@ The SHC App will use the HTTP GET method only, but the HTTP POST method is suppo
 In the case of a HTTP GET request, the query parameters **SHALL** be URL encoded as shown in request example below.
 
 ```
-GET https://auth.pmsserver.com.au/oauth/authorize?response_type=code&client_id=smart-health-checks-application&scope=launch%20openid%20fhirUser%20online_access%20patient%2FAllergyIntolerance.cus%20patient%2FCondition.cus%20patient%2FEncounter.r%20patient%2FImmunization.cs%20patient%2FMedication.r%20patient%2FMedicationStatement.cus%20patient%2FObservation.cs%20patient%2FPatient.r%20patient%2FQuestionnaireResponse.crus%20user%2FPractitioner.r%20launch%2Fquestionnaire%3Frole%3Dhttp%3A%2F%2Fns.electronichealth.net.au%2Fsmart%2Frole%2Fnew&redirect_uri=https%3A%2F%2Fhealthchecks.smartforms.io&state=NhlJ741C31hRDf8v&aud=https%3A%2F%2Fpmsserver.com.au%2Ffhir&launch=15fd8cc0b5ce4e4b9ab1cb83495412f5&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstwcM&code_challenge_method=S256
+GET https://auth.pmsserver.com.au/oauth/authorize?response_type=code&client_id=smart-health-checks-application&scope=launch%20openid%20fhirUser%20online_access%20patient%2FAllergyIntolerance.cus%20patient%2FCondition.cus%20patient%2FEncounter.r%20patient%2FImmunization.cs%20patient%2FMedication.r%20patient%2FMedicationRequest.s%20patient%2FMedicationStatement.cus%20patient%2FObservation.cs%20patient%2FPatient.r%20patient%2FQuestionnaireResponse.crus%20user%2FPractitioner.r%20launch%2Fquestionnaire%3Frole%3Dhttp%3A%2F%2Fns.electronichealth.net.au%2Fsmart%2Frole%2Fnew&redirect_uri=https%3A%2F%2Fhealthchecks.smartforms.io&state=NhlJ741C31hRDf8v&aud=https%3A%2F%2Fpmsserver.com.au%2Ffhir&launch=15fd8cc0b5ce4e4b9ab1cb83495412f5&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstwcM&code_challenge_method=S256
 ```
 
 #### Authorization POST Request
@@ -145,7 +146,7 @@ POST /oauth/authorize
 Content-Type: application/x-www-form-urlencoded
 Host: https://auth.pmsserver.com.au
 
-response_type=code&client_id=smart-health-checks-application&scope=launch%20openid%20fhirUser%20online_access%20patient%2FAllergyIntolerance.cus%20patient%2FCondition.cus%20patient%2FEncounter.r%20patient%2FImmunization.cs%20patient%2FMedication.r%20patient%2FMedicationStatement.cus%20patient%2FObservation.cs%20patient%2FPatient.r%20patient%2FQuestionnaireResponse.crus%20user%2FPractitioner.r%20launch%2Fquestionnaire%3Frole%3Dhttp%3A%2F%2Fns.electronichealth.net.au%2Fsmart%2Frole%2Fnew&redirect_uri=https%3A%2F%2Fhealthchecks.smartforms.io&state=NhlJ741C31hRDf8v&aud=https%3A%2F%2Fpmsserver.com.au%2Ffhir&launch=15fd8cc0b5ce4e4b9ab1cb83495412f5&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstwcM&code_challenge_method=S256
+response_type=code&client_id=smart-health-checks-application&scope=launch%20openid%20fhirUser%20online_access%20patient%2FAllergyIntolerance.cus%20patient%2FCondition.cus%20patient%2FEncounter.r%20patient%2FImmunization.cs%20patient%2FMedication.r%20patient%2FMedicationRequest.s%20patient%2FMedicationStatement.cus%20patient%2FObservation.cs%20patient%2FPatient.r%20patient%2FQuestionnaireResponse.crus%20user%2FPractitioner.r%20launch%2Fquestionnaire%3Frole%3Dhttp%3A%2F%2Fns.electronichealth.net.au%2Fsmart%2Frole%2Fnew&redirect_uri=https%3A%2F%2Fhealthchecks.smartforms.io&state=NhlJ741C31hRDf8v&aud=https%3A%2F%2Fpmsserver.com.au%2Ffhir&launch=15fd8cc0b5ce4e4b9ab1cb83495412f5&code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstwcM&code_challenge_method=S256
 ```
 
 ### Authorization Callback
@@ -368,7 +369,18 @@ A summary of the required SHC profiles and interactions are shown below.
 | [Smart Health Checks Encounter](StructureDefinition-SHCEncounter.html) | **Y** | |
 | [Smart Health Checks Immunization](StructureDefinition-SHCImmunization.html) | | **Y** |
 | [Smart Health Checks Medication](StructureDefinition-SHCMedication.html) | **Y** | |
+| [Smart Health Checks MedicationRequest](StructureDefinition-SHCMedicationRequest.html) | | **Y** |
 | [Smart Health Checks MedicationStatement](StructureDefinition-SHCMedicationStatement.html) | | **Y** |
+| **Observations** | | |
+| • [Smart Health Checks Blood Pressure](StructureDefinition-SHCBloodPressure.html) | | **Y** |
+| • [Smart Health Checks Body Height](StructureDefinition-SHCBodyHeight.html) | | **Y** |
+| • [Smart Health Checks Body Weight](StructureDefinition-SHCBodyWeight.html) | | **Y** |
+| • [Smart Health Checks Head Circumference](StructureDefinition-SHCHeadCircumference.html) | | **Y** |
+| • [Smart Health Checks Heart Rate](StructureDefinition-SHCHeartRate.html) | | **Y** |
+| • [Smart Health Checks Heart Rhythm](StructureDefinition-SHCHeartRhythm.html) | | **Y** |
+| • [Smart Health Checks Pathology Result](StructureDefinition-SHCPathologyResult.html) | | **Y** |
+| • [Smart Health Checks Smoking Status](StructureDefinition-SHCSmokingStatus.html) | | **Y** |
+| • [Smart Health Checks Waist Circumference](StructureDefinition-SHCWaistCircumference.html) | | **Y** |
 | [Smart Health Checks Patient](StructureDefinition-SHCPatient.html) | **Y** | |
 | [Smart Health Checks Practitioner](StructureDefinition-SHCPractitioner.html) | **Y** | |
 | [Smart Health Checks Questionnaire Response](StructureDefinition-SHCQuestionnaireResponse.html) | **Y** | **Y** |

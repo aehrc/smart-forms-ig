@@ -1,0 +1,62 @@
+{
+    "resourceType": "MedicationRequest",
+    "id": "active-atorvastatin-pat-sf",
+    "meta": {
+        "profile": [
+            "https://smartforms.csiro.au/ig/StructureDefinition/SHCMedicationRequest"
+        ]
+    },
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "22785011000036108",
+                "display": "Atorvastatin 40 mg tablet"
+            }
+        ],
+        "text": "Atorvastatin 40mg tab"
+    },
+    "subject": {
+        "reference": "Patient/pat-sf"
+    },
+    "authoredOn": "2026-11-20",
+    "requester": {
+        "reference": "Practitioner/primary-peter"
+    },
+    "dosageInstruction": [
+        {
+            "text": "1 tablet at night",
+            "timing": {
+                "repeat": {
+                    "frequency": 1,
+                    "period": 1,
+                    "periodUnit": "d",
+                    "when": [
+                        "NIGHT"
+                    ]
+                }
+            },
+            "route": {
+                "coding": [
+                    {
+                        "system": "http://snomed.info/sct",
+                        "code": "26643006",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "doseAndRate": [
+                {
+                    "doseQuantity": {
+                        "value": 1,
+                        "unit": "Tablet",
+                        "system": "http://snomed.info/sct",
+                        "code": "732936001"
+                    }
+                }
+            ]
+        }
+    ]
+}
