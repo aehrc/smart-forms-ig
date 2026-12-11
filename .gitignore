@@ -16,3 +16,8 @@ template/
 fhir.schema.json
 /input/images/*.bkp
 /smartforms-template/package**/.index.*
+# Written to the repo root on every build by the IG Publisher (narrative conformance statements)
+/Requirements-fromNarrative.json
+# Temporary downloads left by an unfinished _updatePublisher / _build update
+*.new.bat
+*.new.sh
