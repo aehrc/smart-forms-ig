@@ -8,21 +8,6 @@ Usage: #example
 Title: "Aboriginal and Torres Strait Islander Health Check"
 Description: "Aboriginal and Torres Strait Islander Health Check assessment form."
 
-* contained[+] = YesNo
-* contained[+] = YesNoNA
-* contained[+] = YesNoNotAskedDeclined
-* contained[+] = clinical-condition-1
-* contained[+] = administrative-gender
-* contained[+] = AboriginalTorresStraitIslander
-* contained[+] = PrimaryCarerParentGrandparent
-* contained[+] = australian-pronouns-1
-* contained[+] = australian-states-territories-2
-* contained[+] = gender-identity-response-1
-* contained[+] = biological-sex-1
-* contained[+] = SmokingQuitStatus-1
-* contained[+] = TobaccoUseStatus-1
-* contained[+] = CervicalScreeningStatus-1
-
 //assemble expectation
 * extension[+]
   * url = "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-assemble-expectation"
@@ -224,50 +209,6 @@ Description: "Aboriginal and Torres Strait Islander Health Check assessment form
   * valueCoding
     * system = "http://hl7.org/fhir/version-algorithm"
     * code = #semver
-
-//workaround to stop server stripping of value sets referenced as canonical
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#YesNoNA"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#YesNo"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#YesNoNotAskedDeclined"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#clinical-condition-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#administrative-gender"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#AboriginalTorresStraitIslander"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#PrimaryCarerParentGrandparent"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#australian-pronouns-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#australian-states-territories-2"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#gender-identity-response-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#biological-sex-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#SmokingQuitStatus-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#TobaccoUseStatus-1"
-* extension[+]
-  * url = "https://smartforms.csiro.au/ig/StructureDefinition/ContainedResourceReference"
-  * valueReference.reference = "#CervicalScreeningStatus-1"
 
 * meta.profile[+] = "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-modular"
 * url = "http://www.health.gov.au/assessments/mbs/715"
