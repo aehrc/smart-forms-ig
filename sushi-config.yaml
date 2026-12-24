@@ -258,6 +258,22 @@ resources:
     name: Medication - Bisoprolol
     description: Example of medication for the *Smart Health Checks Medication* profile. Represents an external medication resource referenced by the MedicationStatement example, *MedicationStatement - Active Bisoprolol External*.
     exampleBoolean: true
+  Medication/aspirin-external-pat-sf:
+    name: Medication - Aspirin
+    description: Example of medication for the *Smart Health Checks Medication* profile. Represents an external medication resource referenced by the MedicationRequest example, *MedicationRequest - Active Aspirin External*.
+    exampleBoolean: true
+  MedicationRequest/active-aspirin-external-pat-sf:
+    name: MedicationRequest - Active Aspirin External
+    description: Example of medication request for the *Smart Health Checks MedicationRequest* profile. Represents an active order for an antithrombotic medicine for patient, Mrs. Smart Form with an external medication reference to the Medication example, Medication - Aspirin. This could represent a resource provided by a SHC Host FHIR Server actor for prepopulation.
+    exampleBoolean: true
+  MedicationRequest/active-perindopril-internal-pat-sf:
+    name: MedicationRequest - Active Perindopril Internal
+    description: Example of medication request for the *Smart Health Checks MedicationRequest* profile. Represents an active order for a blood pressure lowering medicine for patient, Mrs. Smart Form with an internal contained medication reference. This could represent a resource provided by a SHC Host FHIR Server actor for prepopulation.
+    exampleBoolean: true
+  MedicationRequest/active-atorvastatin-pat-sf:
+    name: MedicationRequest - Active Atorvastatin
+    description: Example of medication request for the *Smart Health Checks MedicationRequest* profile. Represents an active coded order for a lipid-modifying medicine for patient, Mrs. Smart Form. This could represent a resource provided by a SHC Host FHIR Server actor for prepopulation.
+    exampleBoolean: true
   MedicationStatement/active-bisoprolol-external-pat-sf:
     name: MedicationStatement - Active Bisoprolol External
     description: Example of medication statement for the *Smart Health Checks MedicationStatement* profile. Represents an active medication statement for patient, Mrs. Smart Form with an external medication reference to the Medication example, Medication - Bisoprolol. This could represent a resource provided by a SHC Host FHIR Server actor for prepopulation.

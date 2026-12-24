@@ -1,0 +1,52 @@
+{
+    "resourceType": "MedicationRequest",
+    "id": "active-aspirin-external-pat-sf",
+    "meta": {
+        "profile": [
+            "https://smartforms.csiro.au/ig/StructureDefinition/SHCMedicationRequest"
+        ]
+    },
+    "status": "active",
+    "intent": "order",
+    "medicationReference": {
+        "reference": "Medication/aspirin-external-pat-sf"
+    },
+    "subject": {
+        "reference": "Patient/pat-sf"
+    },
+    "authoredOn": "2026-11-20",
+    "requester": {
+        "reference": "Practitioner/primary-peter"
+    },
+    "dosageInstruction": [
+        {
+            "text": "1 tablet in the morning with food",
+            "timing": {
+                "repeat": {
+                    "frequency": 1,
+                    "period": 1,
+                    "periodUnit": "d"
+                }
+            },
+            "route": {
+                "coding": [
+                    {
+                        "system": "http://snomed.info/sct",
+                        "code": "26643006",
+                        "display": "Oral route"
+                    }
+                ]
+            },
+            "doseAndRate": [
+                {
+                    "doseQuantity": {
+                        "value": 1,
+                        "unit": "Tablet",
+                        "system": "http://snomed.info/sct",
+                        "code": "732936001"
+                    }
+                }
+            ]
+        }
+    ]
+}
